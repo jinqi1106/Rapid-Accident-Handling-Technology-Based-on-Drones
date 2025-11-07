@@ -1,0 +1,8 @@
+/home/ps/NewDisk2/sxj731533730/yolov5/trainData/images/DJI_0995.jpg
+/home/ps/NewDisk2/sxj731533730/yolov5/trainData/images/DJI_0028.jpg
+/home/ps/NewDisk2/sxj731533730/yolov5/trainData/images/DJI_0095.jpg
+/home/ps/NewDisk2/sxj731533730/yolov5/trainData/images/DJI_0073.jpg
+/home/ps/NewDisk2/sxj731533730/yolov5/trainData/images/DJI_0942.jpg
+/home/ps/NewDisk2/sxj731533730/yolov5/trainData/images/DJI_0986.jpg
+/home/ps/NewDisk2/sxj731533730/yolov5/trainData/images/DJI_0199.jpg
+/home/ps/NewDisk2/sxj731533730/yolov5/trainData/images/DJI_0206.jpg
